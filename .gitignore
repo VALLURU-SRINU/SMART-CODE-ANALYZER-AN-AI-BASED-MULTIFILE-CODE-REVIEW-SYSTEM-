@@ -1,0 +1,11 @@
+# secrets and private data: never push these
+.env
+my_settings.txt
+drive_script.gs
+history.csv
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+*.tmp
+.venv/

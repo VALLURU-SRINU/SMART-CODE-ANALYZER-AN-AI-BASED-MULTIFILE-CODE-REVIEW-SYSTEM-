@@ -1,0 +1,6 @@
+# Private. Copy these into .env (local) and into Render > Environment.
+# Do not upload this file to GitHub.
+
+HISTORY_SCRIPT_URL=paste-your-web-app-url-ending-in-/exec
+HISTORY_SCRIPT_KEY=Kn6L2jX_CvBBEynxY4EYB7cMKvhJY3t-nHH1PSbjt2Y
+APP_TIMEZONE=Asia/Kolkata
