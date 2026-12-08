@@ -1,0 +1,2 @@
+# SMART-CODE-ANALYZER-AN-AI-BASED-MULTIFILE-CODE-REVIEW-SYSTEM-
+An AI-based multi-file code review system. Upload a software project as a ZIP file, choose the files you want checked, and get bugs, programming errors and improvement recommendations. Each finding comes with its line number, severity, a suggested fix and its possible real-world impact. Every file also gets a code quality score from 0 to 100.
